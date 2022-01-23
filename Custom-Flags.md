@@ -14,3 +14,10 @@ Per player, the following truth tables apply for the custom flags:
 | DENY | ALLOW | Denied, custom flag denial message applies (custom flag overrides build flag) |
 | ALLOW | DENY | Allowed (custom flag overrides build flag) |
 | ALLOW | ALLOW | Allowed |
+
+| `allow-craft-sink` | `pvp` | Result |
+| --- | --- | --- |
+| DENY | DENY | Denied, normal denial message applies |
+| DENY | ALLOW | Denied, custom flag denial message applies (custom flag overrides build flag) |
+| ALLOW | DENY | Allowed (custom flag overrides build flag) |
+| ALLOW | ALLOW | Allowed |
