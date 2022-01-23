@@ -22,8 +22,12 @@ Per player, the following truth tables apply for the custom flags:
 | ALLOW | DENY | Craft sinks (custom flag overrides pvp flag) |
 | ALLOW | ALLOW | Craft sinks |
 
-| `allow-combat-release` | `pvp` | Result |
-| --- | --- | --- |
+| `allow-combat-release` | `pvp` | `tnt` | Result |
+| --- | --- | --- | --- |
+| - | DENY | DENY | x |
+| - | DENY | ALLOW | x |
+| - | ALLOW | DENY | x |
+| - | ALLOW | ALLOW | x |
 | ALLOW | DENY | Normal release, normal message |
 | ALLOW | ALLOW | Normal release, custom flag message applies (custom flag overrides build flag) |
 | DENY | ALLOW | Combat release (custom flag overrides pvp flag) |
