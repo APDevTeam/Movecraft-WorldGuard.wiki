@@ -18,7 +18,7 @@ Per player, the following truth tables apply for the custom flags:
 | --- | --- | --- |
 | ALLOW | * | Allowed |
 | NONE | ALLOW | Allowed |
-| NONE | NONE | ? |
+| NONE | NONE | Allowed |
 | NONE | DENY | Denied, normal message applies |
 | DENY | * | Denied, custom flag denial message applies |
 
